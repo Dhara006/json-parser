@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment / Credentials
+.env
+service_account.json
+
+# Local temp and output folders
+output_json/
+.temp_downloads/
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
